@@ -16,9 +16,9 @@ jupyter notebook notebook/parallelism_lab.ipynb
    the corpus will be downloaded automatically on first run.
 
 ## files
-- `notebook/parallelism_lab.ipynb` — main notebook with all implementations
+- `profiling_parallel_word_counting.ipynb` — main notebook with all implementations
 - `worker_funcs.py` — map/reduce functions used by multiprocessing and joblib workers
-- `report/report.md` — written analysis and findings
+- `report.md` — written analysis and findings
 
 ## implementations covered
 - sequential baseline (map + reduce with per-stage timing)
